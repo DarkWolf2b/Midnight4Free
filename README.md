@@ -1,4 +1,5 @@
 # Midnight4Free
+## join the discord - https://discord.gg/NMnyjNGCmQ
 #### previously paid client which got cracked and leaked before release
 #### "i don't care if my client gets cracked" - hockeyl8
 
